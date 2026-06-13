@@ -15,9 +15,14 @@ The original course demonstrates the development of a complete online store, inc
 
 The project was built while following the tutorial and later modified for personal learning purposes. Changes include adapting the store concept to a fishing products shop, renaming product categories and items, and experimenting with additional UI and logic adjustments.
 
+## 🚧 Project status
+
+This project is currently **under active development**.  
+Some features are still incomplete and will be improved over time, including UI refinements and additional functionality.
+
 ## Original course
 
-- Video: Full-stack online store (PERN stack) https://www.youtube.com/watch?v=H2GCkRF9eko
+- Video: Full-stack online store (PERN stack)
 - Author: Ulbi TV
 - Source code: https://github.com/utimur/online-store
 - Figma: https://www.figma.com
@@ -49,9 +54,14 @@ This is a learning project. Some parts were implemented following the tutorial, 
 
 Проект был сделан по урокам, а затем доработан в рамках личного обучения. Были изменения: адаптация под магазин товаров для рыбалки, переименование категорий и товаров, а также эксперименты с интерфейсом и логикой.
 
+## 🚧 Статус проекта
+
+Проект находится в активной разработке.  
+Некоторые функции ещё не завершены и будут дорабатываться, включая улучшение интерфейса и добавление нового функционала.
+
 ## Оригинальный курс
 
-- Видео: Full-stack интернет-магазин (PERN stack) https://www.youtube.com/watch?v=H2GCkRF9eko
+- Видео: Full-stack интернет-магазин (PERN stack)
 - Автор: Ulbi TV
 - Исходный код: https://github.com/utimur/online-store
 - Макет: https://www.figma.com
